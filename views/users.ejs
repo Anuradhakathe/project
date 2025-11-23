@@ -1,0 +1,26 @@
+<%- include("menu.ejs") %>
+
+<div class="contsiner">
+    <h1>user details</h1>
+    <table class="table table-bordered table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Password</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <% data.forEach((u, index) => { %>
+                <tr>
+                    <td><%= index + 1 %></td>
+                    <td><%= u.name %></td>
+                    <td><%= u.email %></td>
+                    <td><%= u.password %></td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+</div>
